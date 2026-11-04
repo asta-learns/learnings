@@ -1,0 +1,1 @@
+- FastF1 is built around Pandas DataFrame & Series objects.
