@@ -1,6 +1,5 @@
 from ollama import chat, embed
 import numpy as np
-import requests
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 
@@ -24,7 +23,7 @@ def generate_embeddings(text):
     """
 
     response = embed(
-        model='nomic-embed-text',
+        model=EMBED_MODEL,
         input=text,
     )
 
