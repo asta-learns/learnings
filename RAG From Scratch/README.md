@@ -127,7 +127,7 @@ Airi uses cosine similarity to measure the similarity between the query embeddin
 Given two vectors \(A\) and \(B\), cosine similarity is calculated as:
 
 $$
-\operatorname{similarity}(A,B) =
+\text{similarity}(A,B) =
 \frac{A \cdot B}{\|A\| \times \|B\|}
 $$
 
